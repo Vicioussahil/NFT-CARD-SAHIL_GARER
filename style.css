@@ -1,0 +1,158 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --BGCOLORBODY: hsl(217, 54%, 11%);
+    --BGCOLORCARD: hsl(216, 50%, 16%);
+    --LINECOLOR: hsl(215, 32%, 27%);
+    --COLORWHITE: hsl(0, 0%, 100%);
+    --COLORPARA: hsl(215, 51%, 70%);
+    --COLORNAME1: hsl(178, 100%, 50%);
+    --FSIZE: clamp(0.8rem, 6vw, 1.2rem);
+    --FSIZEHEADING: clamp(1.2rem, 6vw, 1.7rem);
+    --FF: "Outfit", sans-serif;
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    height: 100%;
+    background-color: var(--BGCOLORBODY);
+}
+
+main {
+    border-bottom: 2px solid var(--LINECOLOR);
+    display: flex;
+    flex-flow: column nowrap;
+    font-family: var(--FF);
+    font-size: var(--FSIZE);
+}
+
+.header {
+    background-color: var(--BGCOLORCARD);
+    padding: 1rem;
+    border-radius: 20px;
+}
+
+.mainimage {
+    border-radius: 20px;
+    display: block;
+    max-width: 100%;
+}
+main{
+    width: min(90%,420px);
+}
+.imagesec {
+    position: relative;
+    overflow: hidden;
+    border-radius: 20px;
+}
+.imgactive::after{
+    opacity: 0;
+}
+.imgactive:hover::after {
+    background: url(images/icon-view.svg) center;
+    background-repeat: no-repeat;
+    inset: 0;
+    content: "";
+    position: absolute;
+    inset: 0;
+    background-color: var(--COLORNAME1);
+    opacity: 0.7;
+    transition: opacity 0.3s ease;
+
+}
+
+.paragraph {
+    color: var(--COLORPARA);
+    line-height: 1.5;
+    font-size: var(--FSIZE);
+
+}
+
+.heading {
+    color: var(--COLORWHITE);
+    font-weight: 600;
+    font-size: var(--FSIZEHEADING);
+    margin: 1rem 1rem 1rem 0;
+}
+
+.name1 {
+    display: flex;
+    flex-flow: row nowrap;
+    justify-content: center;
+    align-items: center;
+}
+
+.name1 img,
+.name2 img {
+    width: 17px;
+    height: 30px;
+    margin: 1rem 0.5rem 1rem 0;
+
+}
+
+.name2 {
+    display: flex;
+    margin: 1rem;
+    flex-flow: row nowrap;
+    justify-content: center;
+    align-items: center;
+}
+
+.name1 p {
+    color: var(--COLORNAME1);
+
+
+}
+
+.name2 p {
+    color: var(--COLORPARA);
+}
+
+.namebox {
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+    font-size: var(--FSIZE);
+}
+
+.footer {
+    display: flex;
+    align-items: center;
+    font-family: var(--FF);
+}
+
+.footer img {
+    height: auto;
+    max-width: 40px;
+    border: 1px solid var(--COLORWHITE);
+    border-radius: 30px;
+    margin: 1rem 1rem 1rem 0;
+}
+
+.texthighlight {
+    color: var(--COLORPARA);
+}
+
+.footer p {
+    color: var(--COLORWHITE);
+    font-size: var(--FSIZE);
+}
+
+@media screen and (min-width:768px) {
+    .header {
+        padding: 1.5rem;
+    }
+
+    main {
+        width: min(90%, 420px);
+    }
+}
